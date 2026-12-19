@@ -18,6 +18,8 @@ A marketing site for a food business: a hero carousel of dishes, an about block,
 
 ![Menu page](fitfare-menu.png)
 
+![Contact page](fitfare-contact.png)
+
 ## Stack
 
 - **HTML5** and Bootstrap 5 markup, RTL variant
